@@ -40,7 +40,8 @@
   },
   "stylelint": {
     "extends": [
-      "stylelint-config-twbs-bootstrap"
+      "stylelint-config-standard-scss",
+      "stylelint-config-recess-order"
     ],
     "ignoreFiles": [
       "css/bootstrap/**/*.scss",
@@ -48,13 +49,40 @@
       "js/*.css"
     ],
     "rules": {
-      "no-descending-specificity": null,
-      "no-irregular-whitespace": null,
-      "selector-class-pattern": null,
+      "color-named": "never",
+      "declaration-no-important": true,
+      "font-weight-notation": [
+        "numeric",
+        {
+          "ignore": [
+            "relative"
+          ]
+        }
+      ],
+      "function-url-no-scheme-relative": true,
+      "no-duplicate-selectors": true,
+      "selector-max-attribute": 2,
+      "selector-max-class": 4,
+      "selector-max-combinators": 4,
+      "selector-max-compound-selectors": 4,
       "selector-max-id": 1,
       "selector-max-type": 3,
-      "selector-no-qualifying-type": null,
-      "@stylistic/number-leading-zero": "always"
+      "selector-max-universal": 1,
+      "scss/at-function-named-arguments": "never",
+      "scss/at-mixin-argumentless-call-parentheses": "always",
+      "scss/dimension-no-non-numeric-values": true,
+      "scss/dollar-variable-colon-space-after": "at-least-one-space",
+      "scss/selector-no-redundant-nesting-selector": true,
+      "at-rule-empty-line-before": null,
+      "color-function-alias-notation": null,
+      "color-function-notation": null,
+      "declaration-empty-line-before": null,
+      "media-feature-range-notation": null,
+      "rule-empty-line-before": null,
+      "selector-class-pattern": null,
+      "scss/at-extend-no-missing-placeholder": null,
+      "scss/double-slash-comment-empty-line-before": null,
+      "scss/double-slash-comment-whitespace-inside": null
     }
   },
   "dependencies": {
@@ -81,8 +109,10 @@
     "prismjs": "^1.29.0",
     "process": "^0.11.10",
     "simple-git-hooks": "^2.14.0",
-    "stylelint": "^16.26.1",
-    "stylelint-config-twbs-bootstrap": "^16.1.0",
+    "stylelint": "^18.3.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard-scss": "^18.0.0",
+    "stylelint-order": "^9.0.0",
     "ts-jest": "^29.4.16",
     "typescript": "^5.9.3"
   }

@@ -6,7 +6,7 @@ proseWrap: 'preserve'
 singleQuote: true
 semi: false
 
-# per stylelint-config-twbs-bootstrap
+# Double quotes in SCSS, following Bootstrap's style
 overrides:
   - files: '*.scss'
     options:

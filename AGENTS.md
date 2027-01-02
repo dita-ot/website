@@ -39,7 +39,7 @@ npx eslint --ignore-path .prettierignore "_js/**/*.{js,ts}"
 ## Conventions
 
 - Prettier formats hand-authored files (`.prettierrc.yml`, `.prettierignore`); run `npm run format` rather than hand-formatting.
-- Stylelint config is `stylelint-config-twbs-bootstrap`; `css/bootstrap/**` and `css/main.scss` are excluded.
+- Stylelint config (`stylelint` key in `package.json`) extends `stylelint-config-standard-scss` and `stylelint-config-recess-order`, plus rules adapted from Bootstrap's config. Prettier handles formatting; `css/bootstrap/**` and `css/main.scss` are excluded.
 - No CI workflow in this repository runs these checks, so run them before opening a PR.
 
 ## Commits
