@@ -22,8 +22,12 @@ version: '4.4.2'
 
 # Exclude directories and/or files from the conversion
 exclude:
+  - AGENTS.md
+  - CLAUDE.local.md
+  - CLAUDE.md
   - Gemfile*
   - images/dita-ot_input-output.graffle
+  - justfile
   - LICENSE
   - node_modules
   - package*.js*
